@@ -1,0 +1,13 @@
+/* style.css */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.list-group-item {
+    transition: background-color 0.2s, color 0.2s;
+}
+.list-group-item:hover {
+    background-color: #e9ecef;
+}
